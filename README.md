@@ -1,9 +1,9 @@
 # 一二布布桌面宠物 (Yier & Bubu Desktop Pet)
 
-当前最新版本：**v1.0.1**
+当前最新版本：**v1.1.0**
 
 ## 下载方式
-前往 [Releases 最新版本页面](https://github.com/congcongren183-cell/YierBubuPet/releases/latest) 下载 `YierBubuPet-v1.0.1-win64.zip`，解压后双击 `YierBubuPet.exe` 即可运行（免安装、绿色便携）。
+前往 [Releases 最新版本页面](https://github.com/congcongren183-cell/YierBubuPet/releases/latest) 下载 `YierBubuPet-v1.1.0-win64.zip`，解压后双击 `YierBubuPet.exe` 即可运行（免安装、绿色便携）。
 
 ## 核心特色
 - **99 套正版原画风多帧透明动图** + **15 段原片治愈互动小画面**
